@@ -6,6 +6,7 @@ This is a perfect space to push off enhancements that would seriously stall **v1
 * Secondary typeface (need more designer friends)
 * Button.color Customizations (see bootstrap.min.css options)
 * Theme.color Customizations (background & text: find library that displays/prompts color palette)
+* LIVE-PREVIEW of button pre-add (Angular should do the trick.  That's what it's here for.)
 * Autoplay per button
 * Reset Sound per button
 
