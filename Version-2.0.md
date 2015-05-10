@@ -12,6 +12,6 @@ This is a perfect space to push off enhancements that would seriously stall **v1
 * 'Reset Sound' per button
 
 ###### Version 3.0 (Place to let ideas fly... literally)
-* Save Soundboard (short-url/email-page/download-page/clone-project into new repo??? on to something here...)
+* Save Soundboard (short-url/email-page/download-page/clone-project into new repo??? on to something here...) [export json file with links run through text compression?]
 * Upload sound/ localpath (starting loading up the server, brace yourself)
 * Overall Record Button (no editing, just a recording session with an export prompt)
